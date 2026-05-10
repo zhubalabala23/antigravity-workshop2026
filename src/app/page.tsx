@@ -108,7 +108,7 @@ export default function Home() {
             type="submit"
             className="w-full mt-4 py-4 rounded-2xl bg-gradient-to-r from-[var(--color-pastel-pink)] to-[var(--color-pastel-blue)] text-gray-800 font-bold text-lg shadow-sm hover:shadow-md transition-shadow"
           >
-            Start Planning ✨
+            Start Planning 
           </motion.button>
         </form>
       </motion.div>
